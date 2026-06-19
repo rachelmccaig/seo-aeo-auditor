@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO & AEO Audit · docs.anthropic.com</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #0f172a; color: #e2e8f0;
+    padding: 2rem; max-width: 1100px; margin: 0 auto;
+  }
+  h1 { font-size: 1.75rem; color: #f8fafc; margin-bottom: 0.25rem; }
+  .subtitle { color: #64748b; margin-bottom: 2rem; font-size: 0.9rem; }
+  h2 { font-size: 1.2rem; color: #f1f5f9; margin: 2rem 0 1rem; }
+  h4 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em;
+        color: #94a3b8; margin-bottom: 0.6rem; }
+
+  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+               gap: 1rem; margin-bottom: 2.5rem; }
+  .stat { background: #1e293b; border-radius: 8px; padding: 1.25rem; text-align: center; }
+  .stat-val { font-size: 2rem; font-weight: 700; color: #38bdf8; }
+  .stat-label { font-size: 0.75rem; color: #64748b; margin-top: 0.25rem; }
+
+  .card {
+    background: #1e293b; border-radius: 8px; padding: 1.5rem;
+    margin-bottom: 1.5rem; border-left: 4px solid #334155;
+  }
+  .card-url { font-size: 0.8rem; color: #64748b; word-break: break-all; margin-bottom: 0.75rem; }
+  .pills { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+  .pill {
+    padding: 0.2rem 0.75rem; border-radius: 999px;
+    font-size: 0.78rem; font-weight: 600; color: white;
+  }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  @media (max-width: 650px) { .two-col { grid-template-columns: 1fr; } }
+
+  ul { list-style: none; }
+  li {
+    font-size: 0.82rem; padding: 0.3rem 0;
+    border-bottom: 1px solid #334155; color: #94a3b8;
+    line-height: 1.4;
+  }
+  li.issue { color: #fca5a5; }
+  li.warning { color: #fcd34d; }
+  li.ok { color: #86efac; }
+
+  .dims { display: flex; flex-direction: column; gap: 0.5rem; }
+  .dim-row { display: flex; align-items: center; gap: 0.5rem; }
+  .dim-label { font-size: 0.72rem; color: #94a3b8; width: 170px; flex-shrink: 0; }
+  .bar-track { flex: 1; height: 7px; background: #334155; border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 4px; }
+  .dim-pts { font-size: 0.7rem; color: #475569; width: 30px; text-align: right; flex-shrink: 0; }
+
+  .recs {
+    margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #1e3a5f;
+  }
+  .recs li { color: #a5b4fc; }
+
+  footer { text-align: center; color: #334155; font-size: 0.78rem; margin-top: 3rem; }
+  footer a { color: #38bdf8; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<h1>SEO & AEO Audit</h1>
+<p class="subtitle">docs.anthropic.com · 2026-06-19 17:48:12 · 3 pages</p>
+
+<div class="summary">
+  <div class="stat"><div class="stat-val">71</div><div class="stat-label">Avg SEO Score</div></div>
+  <div class="stat"><div class="stat-val">20</div><div class="stat-label">Avg AEO Score</div></div>
+  <div class="stat"><div class="stat-val">3</div><div class="stat-label">Pages Audited</div></div>
+  <div class="stat"><div class="stat-val">5</div><div class="stat-label">Issues</div></div>
+  <div class="stat"><div class="stat-val">6</div><div class="stat-label">Warnings</div></div>
+</div>
+
+<h2>Page Results <span style="color:#475569;font-size:0.85rem;font-weight:normal">(lowest AEO score first)</span></h2>
+
+
+            <div class="card">
+                <div class="card-url">https://docs.anthropic.com/en/api/messages</div>
+                <div class="pills">
+                    <span class="pill" style="background:#ef4444">
+                        SEO 38/100
+                    </span>
+                    <span class="pill" style="background:#ef4444">
+                        AEO 0/100 · F
+                    </span>
+                </div>
+                <div class="two-col">
+                    <div>
+                        <h4>Technical SEO</h4>
+                        <ul><li class="issue">🔴 Missing meta description</li><li class="issue">🔴 No canonical tag — risk of duplicate content issues</li><li class="issue">🔴 No structured data (JSON-LD) found — add at minimum BreadcrumbList + TechArticle</li><li class="issue">🔴 No Open Graph tags — add og:title, og:description, og:image</li><li class="warning">🟡 Title too short (8 chars, aim 30–60): "Messages"</li><li class="warning">🟡 1/1 images (100%) missing alt text</li><li class="warning">🟡 Heading hierarchy skips: H1 → H3 (skipped level)</li><li class="warning">🟡 No internal links — important for crawlability and PageRank flow</li>
+                            
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>AEO Dimensions</h4>
+                        <div class="dims">
+                    <div class="dim-row">
+                        <span class="dim-label">Direct Answer Structure</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:0%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">0/20</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Qa Patterns</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:0%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">0/20</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Schema For Aeo</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:0%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">0/20</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Entity Definitions</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:0%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">0/15</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Snippet Optimization</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:0%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">0/15</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Content Authority</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:0%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">0/10</span>
+                    </div></div>
+                    </div>
+                </div>
+                <div class="recs"><h4>Recommendations</h4><ul><li>Add a paragraph immediately after the H1 that directly answers the page topic. This is the single highest-leverage AEO c</li><li>Add a clear definitional statement early in the page: "[Product/concept] is a [category] that [distinguishing capability</li><li>Restructure key sections as Q&A: use question-format H2/H3 headings ("How does X work?") followed by a concise answer pa</li></ul></div>
+            </div>
+            <div class="card">
+                <div class="card-url">https://docs.anthropic.com/en/api/rate-limits</div>
+                <div class="pills">
+                    <span class="pill" style="background:#22c55e">
+                        SEO 76/100
+                    </span>
+                    <span class="pill" style="background:#ef4444">
+                        AEO 13/100 · F
+                    </span>
+                </div>
+                <div class="two-col">
+                    <div>
+                        <h4>Technical SEO</h4>
+                        <ul><li class="issue">🔴 No structured data (JSON-LD) found — add at minimum BreadcrumbList + TechArticle</li><li class="warning">🟡 Very few internal links (1) — add contextual links to related pages</li><li class="warning">🟡 Incomplete Open Graph — missing: og_image</li>
+                            
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>AEO Dimensions</h4>
+                        <div class="dims">
+                    <div class="dim-row">
+                        <span class="dim-label">Direct Answer Structure</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:35%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">7/20</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Qa Patterns</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:0%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">0/20</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Schema For Aeo</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:0%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">0/20</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Entity Definitions</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:0%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">0/15</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Snippet Optimization</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:27%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">4/15</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Content Authority</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:20%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">2/10</span>
+                    </div></div>
+                    </div>
+                </div>
+                <div class="recs"><h4>Recommendations</h4><ul><li>Add a clear definitional statement early in the page: "[Product/concept] is a [category] that [distinguishing capability</li><li>Restructure key sections as Q&A: use question-format H2/H3 headings ("How does X work?") followed by a concise answer pa</li><li>No structured data found. Priority order for a documentation page:
+  1. BreadcrumbList (navigation context)
+  2. TechArt</li></ul></div>
+            </div>
+            <div class="card">
+                <div class="card-url">https://docs.anthropic.com/en/api/overview</div>
+                <div class="pills">
+                    <span class="pill" style="background:#22c55e">
+                        SEO 100/100
+                    </span>
+                    <span class="pill" style="background:#ef4444">
+                        AEO 47/100 · D
+                    </span>
+                </div>
+                <div class="two-col">
+                    <div>
+                        <h4>Technical SEO</h4>
+                        <ul>
+                            <li class='ok'>✅ No critical issues</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>AEO Dimensions</h4>
+                        <div class="dims">
+                    <div class="dim-row">
+                        <span class="dim-label">Direct Answer Structure</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:90%;background:#22c55e"></div>
+                        </div>
+                        <span class="dim-pts">18/20</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Qa Patterns</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:30%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">6/20</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Schema For Aeo</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:25%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">5/20</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Entity Definitions</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:27%;background:#ef4444"></div>
+                        </div>
+                        <span class="dim-pts">4/15</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Snippet Optimization</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:53%;background:#f59e0b"></div>
+                        </div>
+                        <span class="dim-pts">8/15</span>
+                    </div>
+                    <div class="dim-row">
+                        <span class="dim-label">Content Authority</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width:60%;background:#f59e0b"></div>
+                        </div>
+                        <span class="dim-pts">6/10</span>
+                    </div></div>
+                    </div>
+                </div>
+                <div class="recs"><h4>Recommendations</h4><ul><li>You have 3 question-format headings — great start. Add FAQPage JSON-LD schema to make them explicit to search engines an</li><li>Breadcrumb nav detected in HTML but no BreadcrumbList JSON-LD. Add the schema to make the hierarchy machine-readable.</li><li>Add more concise answer paragraphs (20–60 words with a clear answer structure). Aim for at least one per major section.</li></ul></div>
+            </div>
+
+<footer>
+  Generated by <a href="https://github.com/your-username/seo-aeo-auditor">seo-aeo-auditor</a>
+</footer>
+
+</body>
+</html>

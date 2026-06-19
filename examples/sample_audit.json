@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "root_url": "https://docs.anthropic.com",
+    "generated": "2026-06-19 17:48:12",
+    "pages_audited": 3
+  },
+  "summary": {
+    "pages": 3,
+    "avg_seo": 71,
+    "avg_aeo": 20,
+    "issues": 5,
+    "warnings": 6,
+    "top_issues": [
+      [
+        "No structured data (JSON-LD) found \u2014 add at minimum BreadcrumbList + T",
+        2
+      ],
+      [
+        "Missing meta description",
+        1
+      ],
+      [
+        "No canonical tag \u2014 risk of duplicate content issues",
+        1
+      ],
+      [
+        "No Open Graph tags \u2014 add og:title, og:description, og:image",
+        1
+      ]
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://docs.anthropic.com/en/api/overview",
+      "seo_score": 100,
+      "aeo_score": 47,
+      "aeo_grade": "D",
+      "seo_issues": [],
+      "seo_warnings": [],
+      "aeo_dimensions": {
+        "direct_answer_structure": {
+          "earned": 18,
+          "max": 20,
+          "pct": 90
+        },
+        "qa_patterns": {
+          "earned": 6,
+          "max": 20,
+          "pct": 30
+        },
+        "schema_for_aeo": {
+          "earned": 5,
+          "max": 20,
+          "pct": 25
+        },
+        "entity_definitions": {
+          "earned": 4,
+          "max": 15,
+          "pct": 27
+        },
+        "snippet_optimization": {
+          "earned": 8,
+          "max": 15,
+          "pct": 53
+        },
+        "content_authority": {
+          "earned": 6,
+          "max": 10,
+          "pct": 60
+        }
+      },
+      "top_recommendations": [
+        "You have 3 question-format headings \u2014 great start. Add FAQPage JSON-LD schema to make them explicit to search engines and LLMs.",
+        "Breadcrumb nav detected in HTML but no BreadcrumbList JSON-LD. Add the schema to make the hierarchy machine-readable.",
+        "Add more concise answer paragraphs (20\u201360 words with a clear answer structure). Aim for at least one per major section.",
+        "Content is brief (212 words). Expand to 500+ words \u2014 LLMs favor comprehensive, authoritative pages.",
+        "Add outbound links to authoritative sources (RFCs, research papers, official docs). Outbound citations are a credibility signal for both Google and LLMs."
+      ]
+    },
+    {
+      "url": "https://docs.anthropic.com/en/api/messages",
+      "seo_score": 38,
+      "aeo_score": 0,
+      "aeo_grade": "F",
+      "seo_issues": [
+        "Missing meta description",
+        "No canonical tag \u2014 risk of duplicate content issues",
+        "No structured data (JSON-LD) found \u2014 add at minimum BreadcrumbList + TechArticle",
+        "No Open Graph tags \u2014 add og:title, og:description, og:image"
+      ],
+      "seo_warnings": [
+        "Title too short (8 chars, aim 30\u201360): \"Messages\"",
+        "1/1 images (100%) missing alt text",
+        "Heading hierarchy skips: H1 \u2192 H3 (skipped level)",
+        "No internal links \u2014 important for crawlability and PageRank flow"
+      ],
+      "aeo_dimensions": {
+        "direct_answer_structure": {
+          "earned": 0,
+          "max": 20,
+          "pct": 0
+        },
+        "qa_patterns": {
+          "earned": 0,
+          "max": 20,
+          "pct": 0
+        },
+        "schema_for_aeo": {
+          "earned": 0,
+          "max": 20,
+          "pct": 0
+        },
+        "entity_definitions": {
+          "earned": 0,
+          "max": 15,
+          "pct": 0
+        },
+        "snippet_optimization": {
+          "earned": 0,
+          "max": 15,
+          "pct": 0
+        },
+        "content_authority": {
+          "earned": 0,
+          "max": 10,
+          "pct": 0
+        }
+      },
+      "top_recommendations": [
+        "Add a paragraph immediately after the H1 that directly answers the page topic. This is the single highest-leverage AEO change for most pages.",
+        "Add a clear definitional statement early in the page: \"[Product/concept] is a [category] that [distinguishing capability]\u2026\" LLMs anchor on these patterns when building answers.",
+        "Restructure key sections as Q&A: use question-format H2/H3 headings (\"How does X work?\") followed by a concise answer paragraph. Then add FAQPage JSON-LD to make the pairs machine-readable.",
+        "No structured data found. Priority order for a documentation page:\n  1. BreadcrumbList (navigation context)\n  2. TechArticle (content type signal)\n  3. FAQPage (for Q&A sections)\nAll should be JSON-LD in <head> \u2014 zero rendering impact.",
+        "No entity definitions detected. For each key product/API/concept, add: \"[Term] is a [category] that [key differentiator]\u2026\" These are the patterns LLMs use to identify authoritative entity pages."
+      ]
+    },
+    {
+      "url": "https://docs.anthropic.com/en/api/rate-limits",
+      "seo_score": 76,
+      "aeo_score": 13,
+      "aeo_grade": "F",
+      "seo_issues": [
+        "No structured data (JSON-LD) found \u2014 add at minimum BreadcrumbList + TechArticle"
+      ],
+      "seo_warnings": [
+        "Very few internal links (1) \u2014 add contextual links to related pages",
+        "Incomplete Open Graph \u2014 missing: og_image"
+      ],
+      "aeo_dimensions": {
+        "direct_answer_structure": {
+          "earned": 7,
+          "max": 20,
+          "pct": 35
+        },
+        "qa_patterns": {
+          "earned": 0,
+          "max": 20,
+          "pct": 0
+        },
+        "schema_for_aeo": {
+          "earned": 0,
+          "max": 20,
+          "pct": 0
+        },
+        "entity_definitions": {
+          "earned": 0,
+          "max": 15,
+          "pct": 0
+        },
+        "snippet_optimization": {
+          "earned": 4,
+          "max": 15,
+          "pct": 27
+        },
+        "content_authority": {
+          "earned": 2,
+          "max": 10,
+          "pct": 20
+        }
+      },
+      "top_recommendations": [
+        "Add a clear definitional statement early in the page: \"[Product/concept] is a [category] that [distinguishing capability]\u2026\" LLMs anchor on these patterns when building answers.",
+        "Restructure key sections as Q&A: use question-format H2/H3 headings (\"How does X work?\") followed by a concise answer paragraph. Then add FAQPage JSON-LD to make the pairs machine-readable.",
+        "No structured data found. Priority order for a documentation page:\n  1. BreadcrumbList (navigation context)\n  2. TechArticle (content type signal)\n  3. FAQPage (for Q&A sections)\nAll should be JSON-LD in <head> \u2014 zero rendering impact.",
+        "No entity definitions detected. For each key product/API/concept, add: \"[Term] is a [category] that [key differentiator]\u2026\" These are the patterns LLMs use to identify authoritative entity pages.",
+        "No snippet-ready content detected. Create paragraphs that are 20\u201360 words and directly answer a question \u2014 these are the blocks AI answer engines extract and cite."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+# SEO & AEO Auditor package
